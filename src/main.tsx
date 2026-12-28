@@ -1,7 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import AuthGate from './AuthGate';
-import './index.css';
 
 const root = document.getElementById('root');
 
